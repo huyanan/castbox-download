@@ -1,0 +1,11 @@
+node_modules/
+downloads/
+*.log
+castbox_download.log
+.DS_Store
+.env
+
+# 爬取/生成的数据（含音频 URL、频道信息等，避免提交到仓库）
+audio_urls.json
+audio_urls.txt
+audio_urls_*.json

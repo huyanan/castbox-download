@@ -1,0 +1,27 @@
+{
+  "name": "castbox-download",
+  "version": "1.0.0",
+  "description": "Castbox 音频下载爬虫",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "server": "node server.js"
+  },
+  "keywords": [
+    "castbox",
+    "crawler",
+    "downloader"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "fs-extra": "^11.2.0",
+    "path": "^0.12.7",
+    "puppeteer-core": "^24.29.1"
+  }
+}

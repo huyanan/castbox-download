@@ -1,0 +1,12 @@
+作者页
+https://castbox.fm/channel/%E9%BB%91%E6%B0%B4%E5%85%AC%E5%9B%AD-id5721558?country=us
+找到trackListCon_list下的所有音频
+
+音频详情页面地址
+https://castbox.fm/episode/%E3%80%8A%E5%85%AB%E4%BB%99%E9%A5%AD%E5%BA%97%E4%B9%8B%E4%BA%BA%E8%82%89%E5%8F%89%E7%83%A7%E5%8C%85%E3%80%8B%E6%B2%A1%E6%9C%89%E5%AE%8C%E6%95%B4%E5%B0%B8%E4%BD%93%EF%BC%8C%E4%B9%9F%E6%B2%A1%E6%9C%89%E5%AE%8C%E6%95%B4%E7%9A%84%E7%9C%9F%E7%9B%B8-%E8%B5%B5%E8%89%BE%E6%96%87-%E9%BB%91%E6%B0%B4%E5%85%AC%E5%9B%AD-id5721558-id861392980?country=us
+
+通过selector获取音频地址
+#root > div > div:nth-child(1) > audio > source
+http://206.237.26.178:13378/feed/bd6f8e2c-7ebc-453d-b2c0-bddb65a730e1/item/8cb2af8c-8ccb-4f8a-a77f-a566c92fe3ff/《八仙饭店之人肉叉烧包》没有完整尸体，也没有完整的真相-赵艾文-黑水公园.m4a
+
+获取所有音频地址，下载所有音频到本地
